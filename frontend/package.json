@@ -1,0 +1,21 @@
+{
+  "name": "yjs-app-frontend",
+  "version": "1.0.0",
+  "description": "Frontend client for Yjs multi-room collaboration",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "yjs",
+    "frontend",
+    "collaboration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+
